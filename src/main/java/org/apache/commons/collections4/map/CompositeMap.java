@@ -237,7 +237,7 @@ public class CompositeMap<K, V> extends AbstractIterableMap<K, V> implements Ser
      *            does not permit {@code null} keys (optional).
      */
     @Override
-    public boolean containsKey(final Object key) {
+    public synchronized boolean containsKey(final Object key) {
         for (int i = composite.length - 1; i >= 0; --i) {
             if (composite[i].containsKey(key)) {
                 return true;

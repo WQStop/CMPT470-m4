@@ -289,7 +289,8 @@ public class MapUtils {
      * @return the value in the Map as a Boolean, {@code false} if null map input
      */
     public static <K> boolean getBooleanValue(final Map<? super K, ?> map, final K key) {
-        return Boolean.TRUE.equals(getBoolean(map, key));
+        final Boolean value = getBoolean(map, key);
+        return Boolean.TRUE.equals(value);
     }
 
     /**

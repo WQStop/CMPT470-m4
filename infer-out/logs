@@ -1,0 +1,990 @@
+[63330][environment] CWD = /home/bigbird/commons-collections
+[63330][environment] No .inferconfig file found
+[63330][environment] Project root = /home/bigbird/commons-collections
+[63330][environment] INFER_ARGS =   @/tmp/args.tmp.b78c54 --progress-bar-style multiline
+[63330][environment] command line arguments:   infer run -- mvn clean compile -Drat.skip=true
+[63330][environment] Available memory at startup: 22866 MB
+[63330][environment] Active checkers: self-in-block (C/C++/ObjC), parameter-not-null-checked (C/C++/ObjC), static-constructor-stall-checker (C/C++/ObjC), starvation (C/C++/ObjC, Java), siof (C/C++/ObjC), racerd (C/C++/ObjC, C#/.Net, Java), pulse (C/C++/ObjC, C#/.Net, Erlang, Hack, Java, Python, Rust, Swift), liveness (C/C++/ObjC), inefficient-keyset-iterator (Java), fragment-retains-view (Java)
+[63330][environment] Scheduler: restart
+[63330][environment] Cores used: 16
+[63330][environment] Infer version v1.2.0-899c7d0ba4
+[63330][environment] Copyright 2009 - present Facebook. All Rights Reserved.
+[63330][environment] 
+[63330][   progress] Capturing in maven mode...
+[63330][      debug] Running maven capture:
+[63330][      debug] mvn 'clean' 'compile' '-Drat.skip=true' '-P' 'infer-capture'
+
+[63397][      debug] Current working directory: '/home/bigbird/commons-collections'
+[63397][      debug] Trying to execute: javac '-J-Duser.language=en' '@/tmp/org.codehaus.plexus.compiler.javac.JavacCompiler12607087943931469850arguments' '@/home/bigbird/commons-collections/infer-out/tmp/javac_args.tmp.fe5ecd' 2>'/home/bigbird/commons-collections/infer-out/tmp/javac.tmp.eb5b10.out'
+[63397][      debug] *** Success. Logs:
+[63397][      debug] Translating 340 source files (587 classes)
+[63397][      debug] Global tenv size global_tenv_size_mb: 0
+[63397][      debug] done capturing all files
+[63397][      debug] GC stats for capture:
+[63397][      debug]   minor_words: 1.99529e+08
+[63397][      debug]   promoted_words: 1.40124e+07
+[63397][      debug]   major_words: 1.54209e+07
+[63397][      debug]   minor_collections: 256
+[63397][      debug]   major_collections: 11
+[63397][      debug]   compactions: 0
+[63397][      debug]   top_heap_words: 11719411
+[63397][      debug]   
+[63397][      debug] GC stats for main_process_full:
+[63397][      debug]   minor_words: 2.02468e+08
+[63397][      debug]   promoted_words: 1.45658e+07
+[63397][      debug]   major_words: 1.60044e+07
+[63397][      debug]   minor_collections: 264
+[63397][      debug]   major_collections: 15
+[63397][      debug]   compactions: 0
+[63397][      debug]   top_heap_words: 11719411
+[63397][      debug]   
+[63330][      debug] GC stats for capture:
+[63330][      debug]   minor_words: 0
+[63330][      debug]   promoted_words: 0
+[63330][      debug]   major_words: 0
+[63330][      debug]   minor_collections: 0
+[63330][      debug]   major_collections: 0
+[63330][      debug]   compactions: 0
+[63330][      debug]   top_heap_words: 637291
+[63330][      debug]   
+[63330][environment] Parallel jobs: 16
+[63330][   progress] Found 359 source files to analyze in /home/bigbird/commons-collections/infer-out
+[63480][   progress] src/main/java/org/apache/commons/collections4/ListUtils.java starting
+[63478][   progress] src/main/java/org/apache/commons/collections4/comparators/BooleanComparator.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/OrderedBidiMap.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/OrderedBidiMap.java DONE
+[63487][   progress] src/main/java/org/apache/commons/collections4/functors/ExceptionClosure.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/list/NodeCachingLinkedList.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/map/PredicatedMap.java starting
+[63487][   progress] src/main/java/org/apache/commons/collections4/functors/ExceptionClosure.java DONE
+[63478][   progress] src/main/java/org/apache/commons/collections4/comparators/BooleanComparator.java DONE
+[63478][   progress] src/main/java/org/apache/commons/collections4/IteratorUtils.java starting
+[63487][   progress] src/main/java/org/apache/commons/collections4/list/LazyList.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/list/NodeCachingLinkedList.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/functors/TruePredicate.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/keyvalue/package-info.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/keyvalue/package-info.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/bag/TransformedSortedBag.java starting
+[63480][   progress] src/main/java/org/apache/commons/collections4/ListUtils.java DONE
+[63480][   progress] src/main/java/org/apache/commons/collections4/set/UnmodifiableNavigableSet.java starting
+[63487][   progress] src/main/java/org/apache/commons/collections4/list/LazyList.java DONE
+[63477][   progress] src/main/java/org/apache/commons/collections4/iterators/ObjectGraphIterator.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/functors/TruePredicate.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/bag/TransformedSortedBag.java DONE
+[63477][   progress] src/main/java/org/apache/commons/collections4/iterators/ObjectGraphIterator.java DONE
+[63486][   progress] src/main/java/org/apache/commons/collections4/map/PredicatedMap.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/queue/AbstractQueueDecorator.java starting
+[63487][   progress] src/main/java/org/apache/commons/collections4/iterators/AbstractEmptyMapIterator.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/properties/package-info.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/properties/package-info.java DONE
+[63486][   progress] src/main/java/org/apache/commons/collections4/bidimap/DualTreeBidiMap.java starting
+[63477][   progress] src/main/java/org/apache/commons/collections4/queue/SynchronizedQueue.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/queue/AbstractQueueDecorator.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/iterators/SingletonListIterator.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/Closure.java starting
+[63487][   progress] src/main/java/org/apache/commons/collections4/iterators/AbstractEmptyMapIterator.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/Closure.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/functors/NOPTransformer.java starting
+[63487][   progress] src/main/java/org/apache/commons/collections4/list/AbstractLinkedListJava21.java starting
+[63477][   progress] src/main/java/org/apache/commons/collections4/queue/SynchronizedQueue.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/functors/NOPTransformer.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/keyvalue/DefaultMapEntry.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/functors/CloneTransformer.java starting
+[63477][   progress] src/main/java/org/apache/commons/collections4/OrderedMap.java starting
+[63485][   progress] src/main/java/org/apache/commons/collections4/map/EntrySetToMapIteratorAdapter.java starting
+[63477][   progress] src/main/java/org/apache/commons/collections4/OrderedMap.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/iterators/SingletonListIterator.java DONE
+[63480][   progress] src/main/java/org/apache/commons/collections4/set/UnmodifiableNavigableSet.java DONE
+[63480][   progress] src/main/java/org/apache/commons/collections4/list/AbstractLinkedList.java starting
+[63477][   progress] src/main/java/org/apache/commons/collections4/comparators/NullComparator.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/functors/CloneTransformer.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/keyvalue/DefaultMapEntry.java DONE
+[63477][   progress] src/main/java/org/apache/commons/collections4/comparators/NullComparator.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/map/AbstractLinkedMap.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/iterators/AbstractUntypedIteratorDecorator.java starting
+[63490][   progress] src/main/java/org/apache/commons/collections4/bag/CollectionSortedBag.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/collection/PredicatedCollection.java starting
+[63477][   progress] src/main/java/org/apache/commons/collections4/bag/AbstractMapBag.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/iterators/CollatingIterator.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/IterableSortedMap.java starting
+[63485][   progress] src/main/java/org/apache/commons/collections4/map/EntrySetToMapIteratorAdapter.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/IterableSortedMap.java DONE
+[63492][   progress] src/main/java/org/apache/commons/collections4/iterators/AbstractUntypedIteratorDecorator.java DONE
+[63486][   progress] src/main/java/org/apache/commons/collections4/bidimap/DualTreeBidiMap.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/functors/AllPredicate.java starting
+[63485][   progress] src/main/java/org/apache/commons/collections4/collection/AbstractCollectionDecorator.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/iterators/PushbackIterator.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/iterators/EnumerationIterator.java starting
+[63478][   progress] src/main/java/org/apache/commons/collections4/IteratorUtils.java DONE
+[63478][   progress] src/main/java/org/apache/commons/collections4/iterators/ArrayListIterator.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/collection/PredicatedCollection.java DONE
+[63490][   progress] src/main/java/org/apache/commons/collections4/bag/CollectionSortedBag.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/multimap/ArrayListValuedLinkedHashMap.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/iterators/PushbackIterator.java DONE
+[63490][   progress] src/main/java/org/apache/commons/collections4/properties/SortedProperties.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/functors/AllPredicate.java DONE
+[63478][   progress] src/main/java/org/apache/commons/collections4/iterators/ArrayListIterator.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/MultiSet.java starting
+[63478][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/Shape.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/MultiSet.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/iterators/CollatingIterator.java DONE
+[63492][   progress] src/main/java/org/apache/commons/collections4/map/LRUMap.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/iterators/EnumerationIterator.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/iterators/LazyIteratorChain.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/IterableGet.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/IterableGet.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/multimap/ArrayListValuedLinkedHashMap.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/iterators/LazyIteratorChain.java DONE
+[63477][   progress] src/main/java/org/apache/commons/collections4/bag/AbstractMapBag.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/splitmap/package-info.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/splitmap/package-info.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/keyvalue/MultiKey.java starting
+[63477][   progress] src/main/java/org/apache/commons/collections4/bidimap/TreeBidiMap.java starting
+[63485][   progress] src/main/java/org/apache/commons/collections4/collection/AbstractCollectionDecorator.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/map/package-info.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/map/package-info.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/PredicateUtils.java starting
+[63478][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/Shape.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/comparators/ComparatorChain.java starting
+[63485][   progress] src/main/java/org/apache/commons/collections4/functors/NotNullPredicate.java starting
+[63478][   progress] src/main/java/org/apache/commons/collections4/map/UnmodifiableOrderedMap.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/ComparatorUtils.java starting
+[63485][   progress] src/main/java/org/apache/commons/collections4/functors/NotNullPredicate.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/comparators/ComparatorChain.java DONE
+[63486][   progress] src/main/java/org/apache/commons/collections4/ComparatorUtils.java DONE
+[63490][   progress] src/main/java/org/apache/commons/collections4/properties/SortedProperties.java DONE
+[63478][   progress] src/main/java/org/apache/commons/collections4/map/UnmodifiableOrderedMap.java DONE
+[63485][   progress] src/main/java/org/apache/commons/collections4/iterators/PeekingIterator.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/multiset/HashMultiSet.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/map/LRUMap.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/keyvalue/MultiKey.java DONE
+[63478][   progress] src/main/java/org/apache/commons/collections4/trie/analyzer/package-info.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/Predicate.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/keyvalue/DefaultKeyValue.java starting
+[63478][   progress] src/main/java/org/apache/commons/collections4/trie/analyzer/package-info.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/PredicateUtils.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/iterators/ListIteratorWrapper.java starting
+[63478][   progress] src/main/java/org/apache/commons/collections4/map/AbstractMapDecorator.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/Predicate.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/queue/CircularFifoQueue.java starting
+[63490][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/LayerManager.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/map/AbstractLinkedMap.java DONE
+[63485][   progress] src/main/java/org/apache/commons/collections4/iterators/PeekingIterator.java DONE
+[63486][   progress] src/main/java/org/apache/commons/collections4/multiset/HashMultiSet.java DONE
+[63485][   progress] src/main/java/org/apache/commons/collections4/OrderedMapIterator.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/list/CursorableLinkedList.java starting
+[63485][   progress] src/main/java/org/apache/commons/collections4/OrderedMapIterator.java DONE
+[63486][   progress] src/main/java/org/apache/commons/collections4/sequence/DeleteCommand.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/keyvalue/DefaultKeyValue.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/properties/SortedPropertiesFactory.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/sequence/DeleteCommand.java DONE
+[63485][   progress] src/main/java/org/apache/commons/collections4/multimap/AbstractMultiValuedMap.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/iterators/UnmodifiableIterator.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/keyvalue/AbstractMapEntryDecorator.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/iterators/ListIteratorWrapper.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/properties/SortedPropertiesFactory.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/multiset/AbstractMultiSetDecorator.java starting
+[63487][   progress] src/main/java/org/apache/commons/collections4/list/AbstractLinkedListJava21.java DONE
+[63492][   progress] src/main/java/org/apache/commons/collections4/keyvalue/AbstractMapEntryDecorator.java DONE
+[63492][   progress] src/main/java/org/apache/commons/collections4/iterators/IteratorEnumeration.java starting
+[63487][   progress] src/main/java/org/apache/commons/collections4/MultiValuedMap.java starting
+[63487][   progress] src/main/java/org/apache/commons/collections4/MultiValuedMap.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/MultiMap.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/iterators/UnmodifiableIterator.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/multiset/AbstractMultiSetDecorator.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/MultiMap.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/iterators/SingletonIterator.java starting
+[63487][   progress] src/main/java/org/apache/commons/collections4/map/MultiValueMap.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/keyvalue/AbstractKeyValue.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/queue/CircularFifoQueue.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/map/AbstractSortedMapDecorator.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/iterators/IteratorEnumeration.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/collection/CompositeCollection.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/iterators/SingletonIterator.java DONE
+[63486][   progress] src/main/java/org/apache/commons/collections4/keyvalue/AbstractKeyValue.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/functors/AnyPredicate.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/bidimap/package-info.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/map/ReferenceMap.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/bidimap/package-info.java DONE
+[63478][   progress] src/main/java/org/apache/commons/collections4/map/AbstractMapDecorator.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/functors/AnyPredicate.java DONE
+[63486][   progress] src/main/java/org/apache/commons/collections4/map/ReferenceMap.java DONE
+[63486][   progress] src/main/java/org/apache/commons/collections4/functors/NullIsExceptionPredicate.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/FactoryUtils.java starting
+[63478][   progress] src/main/java/org/apache/commons/collections4/iterators/TransformIterator.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/functors/OnePredicate.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/functors/NullIsExceptionPredicate.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/functors/OnePredicate.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/BagUtils.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/bidimap/AbstractSortedBidiMapDecorator.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/FactoryUtils.java DONE
+[63490][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/LayerManager.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/map/AbstractSortedMapDecorator.java DONE
+[63492][   progress] src/main/java/org/apache/commons/collections4/multimap/AbstractSetValuedMap.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/comparators/ComparableComparator.java starting
+[63480][   progress] src/main/java/org/apache/commons/collections4/list/AbstractLinkedList.java DONE
+[63490][   progress] src/main/java/org/apache/commons/collections4/MultiSetUtils.java starting
+[63478][   progress] src/main/java/org/apache/commons/collections4/iterators/TransformIterator.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/comparators/ComparableComparator.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/list/CursorableLinkedList.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/BagUtils.java DONE
+[63490][   progress] src/main/java/org/apache/commons/collections4/MultiSetUtils.java DONE
+[63478][   progress] src/main/java/org/apache/commons/collections4/sequence/package-info.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/functors/OrPredicate.java starting
+[63478][   progress] src/main/java/org/apache/commons/collections4/sequence/package-info.java DONE
+[63480][   progress] src/main/java/org/apache/commons/collections4/map/AbstractReferenceMap.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/map/TransformedMap.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/iterators/FilterListIterator.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/bidimap/AbstractSortedBidiMapDecorator.java DONE
+[63490][   progress] src/main/java/org/apache/commons/collections4/sequence/SequencesComparator.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/multimap/AbstractSetValuedMap.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/functors/OrPredicate.java DONE
+[63478][   progress] src/main/java/org/apache/commons/collections4/QueueUtils.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/properties/PropertiesFactory.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/set/TransformedSet.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/map/PredicatedSortedMap.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/set/TransformedSet.java DONE
+[63478][   progress] src/main/java/org/apache/commons/collections4/QueueUtils.java DONE
+[63486][   progress] src/main/java/org/apache/commons/collections4/map/Flat3Map.java starting
+[63478][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/IndexFilter.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/map/TransformedMap.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/collection/CompositeCollection.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/functors/IdentityPredicate.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/multimap/LinkedHashSetValuedLinkedHashMap.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/map/PredicatedSortedMap.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/iterators/FilterListIterator.java DONE
+[63492][   progress] src/main/java/org/apache/commons/collections4/BoundedMap.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/BoundedMap.java DONE
+[63490][   progress] src/main/java/org/apache/commons/collections4/sequence/SequencesComparator.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/KeyValue.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/KeyValue.java DONE
+[63478][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/IndexFilter.java DONE
+[63478][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/WrappedBloomFilter.java starting
+[63490][   progress] src/main/java/org/apache/commons/collections4/Unmodifiable.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/trie/UnmodifiableTrie.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/bidimap/DualLinkedHashBidiMap.java starting
+[63490][   progress] src/main/java/org/apache/commons/collections4/Unmodifiable.java DONE
+[63487][   progress] src/main/java/org/apache/commons/collections4/map/MultiValueMap.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/functors/IdentityPredicate.java DONE
+[63490][   progress] src/main/java/org/apache/commons/collections4/functors/ConstantFactory.java starting
+[63487][   progress] src/main/java/org/apache/commons/collections4/functors/IfTransformer.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/multimap/LinkedHashSetValuedLinkedHashMap.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/map/UnmodifiableEntrySet.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/bidimap/DualLinkedHashBidiMap.java DONE
+[63490][   progress] src/main/java/org/apache/commons/collections4/functors/ConstantFactory.java DONE
+[63487][   progress] src/main/java/org/apache/commons/collections4/functors/IfTransformer.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/iterators/AbstractOrderedMapIteratorDecorator.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/iterators/CartesianProductIterator.java starting
+[63490][   progress] src/main/java/org/apache/commons/collections4/map/ConcurrentReferenceHashMap.java starting
+[63487][   progress] src/main/java/org/apache/commons/collections4/sequence/ReplacementsFinder.java starting
+[63487][   progress] src/main/java/org/apache/commons/collections4/sequence/ReplacementsFinder.java DONE
+[63492][   progress] src/main/java/org/apache/commons/collections4/iterators/CartesianProductIterator.java DONE
+[63487][   progress] src/main/java/org/apache/commons/collections4/list/AbstractSerializableListDecorator.java starting
+[63487][   progress] src/main/java/org/apache/commons/collections4/list/AbstractSerializableListDecorator.java DONE
+[63487][   progress] src/main/java/org/apache/commons/collections4/MapUtils.java starting
+[63478][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/WrappedBloomFilter.java DONE
+[63492][   progress] src/main/java/org/apache/commons/collections4/trie/KeyAnalyzer.java starting
+[63478][   progress] src/main/java/org/apache/commons/collections4/functors/TransformedPredicate.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/map/UnmodifiableEntrySet.java DONE
+[63478][   progress] src/main/java/org/apache/commons/collections4/functors/TransformedPredicate.java DONE
+[63478][   progress] src/main/java/org/apache/commons/collections4/Bag.java starting
+[63478][   progress] src/main/java/org/apache/commons/collections4/Bag.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/functors/package-info.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/trie/UnmodifiableTrie.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/functors/package-info.java DONE
+[63485][   progress] src/main/java/org/apache/commons/collections4/multimap/AbstractMultiValuedMap.java DONE
+[63486][   progress] src/main/java/org/apache/commons/collections4/map/Flat3Map.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/iterators/AbstractOrderedMapIteratorDecorator.java DONE
+[63478][   progress] src/main/java/org/apache/commons/collections4/map/PassiveExpiringMap.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/iterators/EmptyOrderedMapIterator.java starting
+[63485][   progress] src/main/java/org/apache/commons/collections4/Transformer.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/bidimap/AbstractBidiMapDecorator.java starting
+[63485][   progress] src/main/java/org/apache/commons/collections4/Transformer.java DONE
+[63492][   progress] src/main/java/org/apache/commons/collections4/trie/KeyAnalyzer.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/multiset/AbstractMultiSet.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/iterators/EmptyOrderedMapIterator.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/multimap/AbstractMultiValuedMapDecorator.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/set/AbstractSetDecorator.java starting
+[63485][   progress] src/main/java/org/apache/commons/collections4/functors/InstantiateFactory.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/IndexExtractor.java starting
+[63485][   progress] src/main/java/org/apache/commons/collections4/functors/InstantiateFactory.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/set/AbstractSetDecorator.java DONE
+[63485][   progress] src/main/java/org/apache/commons/collections4/functors/ComparatorPredicate.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/list/AbstractListDecorator.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/multimap/AbstractMultiValuedMapDecorator.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/multimap/HashSetValuedHashMap.java starting
+[63478][   progress] src/main/java/org/apache/commons/collections4/map/PassiveExpiringMap.java DONE
+[63485][   progress] src/main/java/org/apache/commons/collections4/functors/ComparatorPredicate.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/properties/PropertiesFactory.java DONE
+[63492][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/IndexExtractor.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/functors/ExceptionFactory.java starting
+[63478][   progress] src/main/java/org/apache/commons/collections4/sequence/InsertCommand.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/iterators/IteratorChain.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/list/AbstractListDecorator.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/multimap/HashSetValuedHashMap.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/set/CompositeSet.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/iterators/AbstractMapIteratorDecorator.java starting
+[63478][   progress] src/main/java/org/apache/commons/collections4/sequence/InsertCommand.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/functors/ExceptionFactory.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/multiset/AbstractMultiSet.java DONE
+[63485][   progress] src/main/java/org/apache/commons/collections4/iterators/ExtendedIterator.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/iterators/AbstractMapIteratorDecorator.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/Factory.java starting
+[63478][   progress] src/main/java/org/apache/commons/collections4/trie/AbstractBitwiseTrie.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/map/ReferenceIdentityMap.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/LongBiPredicate.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/LongBiPredicate.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/IndexUtils.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/Factory.java DONE
+[63492][   progress] src/main/java/org/apache/commons/collections4/iterators/IteratorChain.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/queue/package-info.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/FunctorException.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/queue/package-info.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/IndexUtils.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/sequence/ReplacementsHandler.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/iterators/UnmodifiableMapIterator.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/sequence/ReplacementsHandler.java DONE
+[63492][   progress] src/main/java/org/apache/commons/collections4/FunctorException.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/MapIterator.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/bidimap/AbstractBidiMapDecorator.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/MapIterator.java DONE
+[63492][   progress] src/main/java/org/apache/commons/collections4/multiset/SynchronizedMultiSet.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/map/ReferenceIdentityMap.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/iterators/UnmodifiableMapIterator.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/map/FixedSizeMap.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/functors/FunctorUtils.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/bag/CollectionBag.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/functors/PrototypeFactory.java starting
+[63478][   progress] src/main/java/org/apache/commons/collections4/trie/AbstractBitwiseTrie.java DONE
+[63485][   progress] src/main/java/org/apache/commons/collections4/iterators/ExtendedIterator.java DONE
+[63486][   progress] src/main/java/org/apache/commons/collections4/functors/FunctorUtils.java DONE
+[63478][   progress] src/main/java/org/apache/commons/collections4/keyvalue/AbstractMapEntry.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/map/AbstractHashedMap.java starting
+[63485][   progress] src/main/java/org/apache/commons/collections4/functors/NotPredicate.java starting
+[63485][   progress] src/main/java/org/apache/commons/collections4/functors/NotPredicate.java DONE
+[63492][   progress] src/main/java/org/apache/commons/collections4/multiset/SynchronizedMultiSet.java DONE
+[63488][   progress] src/main/java/org/apache/commons/collections4/map/UnmodifiableSortedMap.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/functors/PrototypeFactory.java DONE
+[63492][   progress] src/main/java/org/apache/commons/collections4/sequence/KeepCommand.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/sequence/KeepCommand.java DONE
+[63478][   progress] src/main/java/org/apache/commons/collections4/keyvalue/AbstractMapEntry.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/set/CompositeSet.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/map/FixedSizeMap.java DONE
+[63478][   progress] src/main/java/org/apache/commons/collections4/functors/CatchAndRethrowClosure.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/list/PredicatedList.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/set/MapBackedSet.java starting
+[63478][   progress] src/main/java/org/apache/commons/collections4/functors/CatchAndRethrowClosure.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/bag/CollectionBag.java DONE
+[63492][   progress] src/main/java/org/apache/commons/collections4/functors/MapTransformer.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/bag/AbstractBagDecorator.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/functors/MapTransformer.java DONE
+[63488][   progress] src/main/java/org/apache/commons/collections4/map/UnmodifiableSortedMap.java DONE
+[63492][   progress] src/main/java/org/apache/commons/collections4/bidimap/AbstractOrderedBidiMapDecorator.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/bag/AbstractBagDecorator.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/map/DefaultedMap.java starting
+[63480][   progress] src/main/java/org/apache/commons/collections4/map/AbstractReferenceMap.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/set/MapBackedSet.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/list/PredicatedList.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/functors/PredicateTransformer.java starting
+[63478][   progress] src/main/java/org/apache/commons/collections4/trie/AbstractPatriciaTrie.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/multiset/UnmodifiableMultiSet.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/SortedBag.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/SortedBag.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/map/DefaultedMap.java DONE
+[63480][   progress] src/main/java/org/apache/commons/collections4/functors/ExceptionTransformer.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/multimap/TransformedMultiValuedMap.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/list/GrowthList.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/bidimap/AbstractOrderedBidiMapDecorator.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/functors/PredicateTransformer.java DONE
+[63488][   progress] src/main/java/org/apache/commons/collections4/bag/TreeBag.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/functors/AbstractPredicate.java starting
+[63480][   progress] src/main/java/org/apache/commons/collections4/functors/ExceptionTransformer.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/functors/AbstractPredicate.java DONE
+[63480][   progress] src/main/java/org/apache/commons/collections4/set/PredicatedNavigableSet.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/EnhancedDoubleHasher.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/list/GrowthList.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/multimap/TransformedMultiValuedMap.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/functors/NonePredicate.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/set/TransformedSortedSet.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/multiset/UnmodifiableMultiSet.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/functors/NonePredicate.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/multimap/UnmodifiableMultiValuedMap.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/SortedBidiMap.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/EnhancedDoubleHasher.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/SortedBidiMap.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/collection/UnmodifiableCollection.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/bidimap/UnmodifiableOrderedBidiMap.java starting
+[63488][   progress] src/main/java/org/apache/commons/collections4/bag/TreeBag.java DONE
+[63492][   progress] src/main/java/org/apache/commons/collections4/multimap/package-info.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/set/TransformedSortedSet.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/functors/TransformerPredicate.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/multimap/package-info.java DONE
+[63488][   progress] src/main/java/org/apache/commons/collections4/collection/SynchronizedCollection.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/functors/PredicateDecorator.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/functors/PredicateDecorator.java DONE
+[63492][   progress] src/main/java/org/apache/commons/collections4/map/CompositeMap.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/functors/TransformerPredicate.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/list/package-info.java starting
+[63480][   progress] src/main/java/org/apache/commons/collections4/set/PredicatedNavigableSet.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/list/package-info.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/functors/TransformerClosure.java starting
+[63480][   progress] src/main/java/org/apache/commons/collections4/map/SingletonMap.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/functors/TransformerClosure.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/SparseBloomFilter.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/bidimap/UnmodifiableOrderedBidiMap.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/Equator.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/Equator.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/iterators/UnmodifiableListIterator.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/multimap/UnmodifiableMultiValuedMap.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/bag/AbstractSortedBagDecorator.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/collection/UnmodifiableCollection.java DONE
+[63486][   progress] src/main/java/org/apache/commons/collections4/map/AbstractHashedMap.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/bag/AbstractSortedBagDecorator.java DONE
+[63486][   progress] src/main/java/org/apache/commons/collections4/bag/PredicatedSortedBag.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/iterators/UnmodifiableListIterator.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/iterators/UnmodifiableOrderedMapIterator.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/Get.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/SparseBloomFilter.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/Get.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/multiset/package-info.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/multiset/package-info.java DONE
+[63488][   progress] src/main/java/org/apache/commons/collections4/collection/SynchronizedCollection.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/set/PredicatedSortedSet.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/splitmap/AbstractIterableGetMapDecorator.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/iterators/UnmodifiableOrderedMapIterator.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/functors/NullIsTruePredicate.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/bag/PredicatedSortedBag.java DONE
+[63486][   progress] src/main/java/org/apache/commons/collections4/comparators/TransformingComparator.java starting
+[63490][   progress] src/main/java/org/apache/commons/collections4/map/ConcurrentReferenceHashMap.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/BoundedCollection.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/functors/NullIsTruePredicate.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/BoundedCollection.java DONE
+[63490][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/ArrayCountingBloomFilter.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/SetUtils.java starting
+[63480][   progress] src/main/java/org/apache/commons/collections4/map/SingletonMap.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/set/PredicatedSortedSet.java DONE
+[63488][   progress] src/main/java/org/apache/commons/collections4/bidimap/AbstractDualBidiMap.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/comparators/TransformingComparator.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/splitmap/AbstractIterableGetMapDecorator.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/bag/TransformedBag.java starting
+[63480][   progress] src/main/java/org/apache/commons/collections4/functors/NOPClosure.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/list/FixedSizeList.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/map/CompositeMap.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/BloomFilterExtractor.java starting
+[63477][   progress] src/main/java/org/apache/commons/collections4/bidimap/TreeBidiMap.java DONE
+[63477][   progress] src/main/java/org/apache/commons/collections4/keyvalue/UnmodifiableMapEntry.java starting
+[63480][   progress] src/main/java/org/apache/commons/collections4/functors/NOPClosure.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/iterators/AbstractIteratorDecorator.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/SetOperations.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/iterators/AbstractIteratorDecorator.java DONE
+[63477][   progress] src/main/java/org/apache/commons/collections4/keyvalue/UnmodifiableMapEntry.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/bag/TransformedBag.java DONE
+[63477][   progress] src/main/java/org/apache/commons/collections4/functors/WhileClosure.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/functors/SwitchTransformer.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/iterators/NodeListIterator.java starting
+[63480][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/SimpleBloomFilter.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/iterators/NodeListIterator.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/functors/NullPredicate.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/BloomFilterExtractor.java DONE
+[63477][   progress] src/main/java/org/apache/commons/collections4/functors/WhileClosure.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/MultiMapUtils.java starting
+[63477][   progress] src/main/java/org/apache/commons/collections4/functors/ChainedTransformer.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/functors/SwitchTransformer.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/functors/NullPredicate.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/set/package-info.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/iterators/UniqueFilterIterator.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/set/package-info.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/iterators/UniqueFilterIterator.java DONE
+[63477][   progress] src/main/java/org/apache/commons/collections4/functors/ChainedTransformer.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/MultiMapUtils.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/properties/AbstractPropertiesFactory.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/trie/package-info.java starting
+[63485][   progress] src/main/java/org/apache/commons/collections4/set/UnmodifiableSet.java starting
+[63477][   progress] src/main/java/org/apache/commons/collections4/FluentIterable.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/trie/package-info.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/iterators/AbstractEmptyIterator.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/functors/StringValueTransformer.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/functors/StringValueTransformer.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/iterators/AbstractEmptyIterator.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/trie/analyzer/StringKeyAnalyzer.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/map/LazyMap.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/properties/AbstractPropertiesFactory.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/list/TransformedList.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/SetOperations.java DONE
+[63486][   progress] src/main/java/org/apache/commons/collections4/list/FixedSizeList.java DONE
+[63485][   progress] src/main/java/org/apache/commons/collections4/set/UnmodifiableSet.java DONE
+[63480][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/SimpleBloomFilter.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/map/LazyMap.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/trie/analyzer/StringKeyAnalyzer.java DONE
+[63490][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/ArrayCountingBloomFilter.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/iterators/ArrayIterator.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/map/StaticBucketMap.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/iterators/EmptyOrderedIterator.java starting
+[63480][   progress] src/main/java/org/apache/commons/collections4/ClosureUtils.java starting
+[63477][   progress] src/main/java/org/apache/commons/collections4/FluentIterable.java DONE
+[63477][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/CellExtractor.java starting
+[63485][   progress] src/main/java/org/apache/commons/collections4/Put.java starting
+[63488][   progress] src/main/java/org/apache/commons/collections4/bidimap/AbstractDualBidiMap.java DONE
+[63485][   progress] src/main/java/org/apache/commons/collections4/Put.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/IterableMap.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/IterableMap.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/iterators/ArrayIterator.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/list/TransformedList.java DONE
+[63490][   progress] src/main/java/org/apache/commons/collections4/map/ListOrderedMap.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/SetUtils.java DONE
+[63486][   progress] src/main/java/org/apache/commons/collections4/iterators/EmptyOrderedIterator.java DONE
+[63480][   progress] src/main/java/org/apache/commons/collections4/ClosureUtils.java DONE
+[63490][   progress] src/main/java/org/apache/commons/collections4/map/ListOrderedMap.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/bag/package-info.java starting
+[63480][   progress] src/main/java/org/apache/commons/collections4/map/AbstractOrderedMapDecorator.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/ArrayUtils.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/iterators/AbstractListIteratorDecorator.java starting
+[63485][   progress] src/main/java/org/apache/commons/collections4/collection/TransformedCollection.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/iterators/EntrySetMapIterator.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/bag/package-info.java DONE
+[63488][   progress] src/main/java/org/apache/commons/collections4/set/TransformedNavigableSet.java starting
+[63490][   progress] src/main/java/org/apache/commons/collections4/sequence/EditCommand.java starting
+[63490][   progress] src/main/java/org/apache/commons/collections4/sequence/EditCommand.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/ArrayUtils.java DONE
+[63477][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/CellExtractor.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/set/AbstractSerializableSetDecorator.java starting
+[63477][   progress] src/main/java/org/apache/commons/collections4/iterators/PermutationIterator.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/functors/UniquePredicate.java starting
+[63490][   progress] src/main/java/org/apache/commons/collections4/SplitMapUtils.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/bag/UnmodifiableBag.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/set/AbstractSerializableSetDecorator.java DONE
+[63480][   progress] src/main/java/org/apache/commons/collections4/map/AbstractOrderedMapDecorator.java DONE
+[63486][   progress] src/main/java/org/apache/commons/collections4/iterators/EntrySetMapIterator.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/iterators/AbstractListIteratorDecorator.java DONE
+[63477][   progress] src/main/java/org/apache/commons/collections4/iterators/PermutationIterator.java DONE
+[63485][   progress] src/main/java/org/apache/commons/collections4/collection/TransformedCollection.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/functors/UniquePredicate.java DONE
+[63480][   progress] src/main/java/org/apache/commons/collections4/set/UnmodifiableSortedSet.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/sequence/CommandVisitor.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/functors/InvokerTransformer.java starting
+[63485][   progress] src/main/java/org/apache/commons/collections4/queue/UnmodifiableQueue.java starting
+[63477][   progress] src/main/java/org/apache/commons/collections4/map/LinkedMap.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/ResettableIterator.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/functors/InstanceofPredicate.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/sequence/CommandVisitor.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/ResettableIterator.java DONE
+[63486][   progress] src/main/java/org/apache/commons/collections4/functors/InvokerTransformer.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/functors/InstanceofPredicate.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/queue/TransformedQueue.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/iterators/IteratorOperations.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/multimap/ArrayListValuedHashMap.java starting
+[63488][   progress] src/main/java/org/apache/commons/collections4/set/TransformedNavigableSet.java DONE
+[63486][   progress] src/main/java/org/apache/commons/collections4/set/PredicatedSet.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/bag/UnmodifiableBag.java DONE
+[63486][   progress] src/main/java/org/apache/commons/collections4/set/PredicatedSet.java DONE
+[63490][   progress] src/main/java/org/apache/commons/collections4/SplitMapUtils.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/BidiMap.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/list/TreeList.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/queue/TransformedQueue.java DONE
+[63490][   progress] src/main/java/org/apache/commons/collections4/keyvalue/TiedMapEntry.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/multimap/ArrayListValuedHashMap.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/BidiMap.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/iterators/ReverseListIterator.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/CollectionUtils.java starting
+[63488][   progress] src/main/java/org/apache/commons/collections4/iterators/LoopingListIterator.java starting
+[63480][   progress] src/main/java/org/apache/commons/collections4/set/UnmodifiableSortedSet.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/IterableUtils.java starting
+[63480][   progress] src/main/java/org/apache/commons/collections4/multiset/PredicatedMultiSet.java starting
+[63485][   progress] src/main/java/org/apache/commons/collections4/queue/UnmodifiableQueue.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/iterators/IteratorOperations.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/map/LazySortedMap.java starting
+[63490][   progress] src/main/java/org/apache/commons/collections4/keyvalue/TiedMapEntry.java DONE
+[63490][   progress] src/main/java/org/apache/commons/collections4/list/UnmodifiableList.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/iterators/ReverseListIterator.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/BloomFilter.java starting
+[63488][   progress] src/main/java/org/apache/commons/collections4/iterators/LoopingListIterator.java DONE
+[63480][   progress] src/main/java/org/apache/commons/collections4/multiset/PredicatedMultiSet.java DONE
+[63488][   progress] src/main/java/org/apache/commons/collections4/map/HashedMap.java starting
+[63480][   progress] src/main/java/org/apache/commons/collections4/functors/ClosureTransformer.java starting
+[63480][   progress] src/main/java/org/apache/commons/collections4/functors/ClosureTransformer.java DONE
+[63485][   progress] src/main/java/org/apache/commons/collections4/iterators/SkippingIterator.java starting
+[63488][   progress] src/main/java/org/apache/commons/collections4/map/HashedMap.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/map/LazySortedMap.java DONE
+[63480][   progress] src/main/java/org/apache/commons/collections4/map/AbstractInputCheckedMapDecorator.java starting
+[63485][   progress] src/main/java/org/apache/commons/collections4/iterators/SkippingIterator.java DONE
+[63488][   progress] src/main/java/org/apache/commons/collections4/collection/package-info.java starting
+[63485][   progress] src/main/java/org/apache/commons/collections4/bag/SynchronizedBag.java starting
+[63488][   progress] src/main/java/org/apache/commons/collections4/collection/package-info.java DONE
+[63488][   progress] src/main/java/org/apache/commons/collections4/SetValuedMap.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/map/StaticBucketMap.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/iterators/LoopingIterator.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/BloomFilter.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/TransformerUtils.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/set/AbstractSortedSetDecorator.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/list/TreeList.java DONE
+[63488][   progress] src/main/java/org/apache/commons/collections4/SetValuedMap.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/iterators/LoopingIterator.java DONE
+[63477][   progress] src/main/java/org/apache/commons/collections4/map/LinkedMap.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/trie/PatriciaTrie.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/iterators/EmptyMapIterator.java starting
+[63477][   progress] src/main/java/org/apache/commons/collections4/Trie.java starting
+[63485][   progress] src/main/java/org/apache/commons/collections4/bag/SynchronizedBag.java DONE
+[63477][   progress] src/main/java/org/apache/commons/collections4/Trie.java DONE
+[63488][   progress] src/main/java/org/apache/commons/collections4/EnumerationUtils.java starting
+[63477][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/CountingBloomFilter.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/trie/PatriciaTrie.java DONE
+[63486][   progress] src/main/java/org/apache/commons/collections4/iterators/EmptyMapIterator.java DONE
+[63490][   progress] src/main/java/org/apache/commons/collections4/list/UnmodifiableList.java DONE
+[63492][   progress] src/main/java/org/apache/commons/collections4/set/AbstractSortedSetDecorator.java DONE
+[63480][   progress] src/main/java/org/apache/commons/collections4/map/AbstractInputCheckedMapDecorator.java DONE
+[63488][   progress] src/main/java/org/apache/commons/collections4/EnumerationUtils.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/TransformerUtils.java DONE
+[63485][   progress] src/main/java/org/apache/commons/collections4/functors/DefaultEquator.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/iterators/EmptyIterator.java starting
+[63480][   progress] src/main/java/org/apache/commons/collections4/bag/PredicatedBag.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/bag/UnmodifiableSortedBag.java starting
+[63488][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/LayeredBloomFilter.java starting
+[63490][   progress] src/main/java/org/apache/commons/collections4/ListValuedMap.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/set/AbstractNavigableSetDecorator.java starting
+[63490][   progress] src/main/java/org/apache/commons/collections4/ListValuedMap.java DONE
+[63485][   progress] src/main/java/org/apache/commons/collections4/functors/DefaultEquator.java DONE
+[63477][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/CountingBloomFilter.java DONE
+[63490][   progress] src/main/java/org/apache/commons/collections4/collection/IndexedCollection.java starting
+[63485][   progress] src/main/java/org/apache/commons/collections4/TrieUtils.java starting
+[63477][   progress] src/main/java/org/apache/commons/collections4/comparators/ReverseComparator.java starting
+[63485][   progress] src/main/java/org/apache/commons/collections4/TrieUtils.java DONE
+[63485][   progress] src/main/java/org/apache/commons/collections4/multiset/AbstractMapMultiSet.java starting
+[63480][   progress] src/main/java/org/apache/commons/collections4/bag/PredicatedBag.java DONE
+[63477][   progress] src/main/java/org/apache/commons/collections4/comparators/ReverseComparator.java DONE
+[63480][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/CountingPredicate.java starting
+[63477][   progress] src/main/java/org/apache/commons/collections4/bag/SynchronizedSortedBag.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/iterators/EmptyIterator.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/map/TransformedSortedMap.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/CountingLongPredicate.java starting
+[63480][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/CountingPredicate.java DONE
+[63486][   progress] src/main/java/org/apache/commons/collections4/bag/UnmodifiableSortedBag.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/CountingLongPredicate.java DONE
+[63480][   progress] src/main/java/org/apache/commons/collections4/map/UnmodifiableMap.java starting
+[63477][   progress] src/main/java/org/apache/commons/collections4/bag/SynchronizedSortedBag.java DONE
+[63486][   progress] src/main/java/org/apache/commons/collections4/bidimap/UnmodifiableSortedBidiMap.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/splitmap/TransformedSplitMap.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/set/AbstractNavigableSetDecorator.java DONE
+[63477][   progress] src/main/java/org/apache/commons/collections4/properties/OrderedPropertiesFactory.java starting
+[63477][   progress] src/main/java/org/apache/commons/collections4/properties/OrderedPropertiesFactory.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/map/TransformedSortedMap.java DONE
+[63492][   progress] src/main/java/org/apache/commons/collections4/sequence/EditScript.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/ArrayStack.java starting
+[63490][   progress] src/main/java/org/apache/commons/collections4/collection/IndexedCollection.java DONE
+[63477][   progress] src/main/java/org/apache/commons/collections4/package-info.java starting
+[63477][   progress] src/main/java/org/apache/commons/collections4/package-info.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/splitmap/TransformedSplitMap.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/iterators/IteratorIterable.java starting
+[63490][   progress] src/main/java/org/apache/commons/collections4/OrderedIterator.java starting
+[63477][   progress] src/main/java/org/apache/commons/collections4/functors/ConstantTransformer.java starting
+[63483][   progress] src/main/java/org/apache/commons/collections4/functors/ChainedClosure.java starting
+[63490][   progress] src/main/java/org/apache/commons/collections4/OrderedIterator.java DONE
+[63478][   progress] src/main/java/org/apache/commons/collections4/trie/AbstractPatriciaTrie.java DONE
+[63492][   progress] src/main/java/org/apache/commons/collections4/sequence/EditScript.java DONE
+[63480][   progress] src/main/java/org/apache/commons/collections4/map/UnmodifiableMap.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/ArrayStack.java DONE
+[63483][   progress] src/main/java/org/apache/commons/collections4/functors/ChainedClosure.java DONE
+[63480][   progress] src/main/java/org/apache/commons/collections4/map/FixedSizeSortedMap.java starting
+[63478][   progress] src/main/java/org/apache/commons/collections4/iterators/ZippingIterator.java starting
+[63490][   progress] src/main/java/org/apache/commons/collections4/functors/FalsePredicate.java starting
+[63483][   progress] src/main/java/org/apache/commons/collections4/functors/AndPredicate.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/ResettableListIterator.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/bag/HashBag.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/ResettableListIterator.java DONE
+[63477][   progress] src/main/java/org/apache/commons/collections4/functors/ConstantTransformer.java DONE
+[63483][   progress] src/main/java/org/apache/commons/collections4/functors/AndPredicate.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/iterators/IteratorIterable.java DONE
+[63483][   progress] src/main/java/org/apache/commons/collections4/map/AbstractIterableMap.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/Hasher.java starting
+[63490][   progress] src/main/java/org/apache/commons/collections4/functors/FalsePredicate.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/Hasher.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/iterators/package-info.java starting
+[63490][   progress] src/main/java/org/apache/commons/collections4/functors/ExceptionPredicate.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/iterators/package-info.java DONE
+[63477][   progress] src/main/java/org/apache/commons/collections4/list/SetUniqueList.java starting
+[63483][   progress] src/main/java/org/apache/commons/collections4/map/AbstractIterableMap.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/functors/NullIsFalsePredicate.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/IterableUtils.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/functors/NullIsFalsePredicate.java DONE
+[63492][   progress] src/main/java/org/apache/commons/collections4/bag/HashBag.java DONE
+[63490][   progress] src/main/java/org/apache/commons/collections4/functors/ExceptionPredicate.java DONE
+[63483][   progress] src/main/java/org/apache/commons/collections4/comparators/FixedOrderComparator.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/BitMaps.java starting
+[63485][   progress] src/main/java/org/apache/commons/collections4/multiset/AbstractMapMultiSet.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/iterators/ObjectArrayListIterator.java starting
+[63485][   progress] src/main/java/org/apache/commons/collections4/iterators/BoundedIterator.java starting
+[63478][   progress] src/main/java/org/apache/commons/collections4/iterators/ZippingIterator.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/BitMapExtractor.java starting
+[63490][   progress] src/main/java/org/apache/commons/collections4/multimap/AbstractListValuedMap.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/functors/AbstractQuantifierPredicate.java starting
+[63478][   progress] src/main/java/org/apache/commons/collections4/properties/OrderedProperties.java starting
+[63486][   progress] src/main/java/org/apache/commons/collections4/bidimap/UnmodifiableSortedBidiMap.java DONE
+[63485][   progress] src/main/java/org/apache/commons/collections4/iterators/BoundedIterator.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/CollectionUtils.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/BitMaps.java DONE
+[63486][   progress] src/main/java/org/apache/commons/collections4/iterators/ObjectArrayIterator.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/functors/InstantiateTransformer.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/comparators/package-info.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/functors/AbstractQuantifierPredicate.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/comparators/package-info.java DONE
+[63488][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/LayeredBloomFilter.java DONE
+[63485][   progress] src/main/java/org/apache/commons/collections4/functors/EqualPredicate.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/iterators/ObjectArrayListIterator.java DONE
+[63492][   progress] src/main/java/org/apache/commons/collections4/functors/FactoryTransformer.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/map/CaseInsensitiveMap.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/functors/ForClosure.java starting
+[63480][   progress] src/main/java/org/apache/commons/collections4/map/FixedSizeSortedMap.java DONE
+[63480][   progress] src/main/java/org/apache/commons/collections4/bidimap/DualHashBidiMap.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/functors/FactoryTransformer.java DONE
+[63488][   progress] src/main/java/org/apache/commons/collections4/functors/SwitchClosure.java starting
+[63489][   progress] src/main/java/org/apache/commons/collections4/functors/InstantiateTransformer.java DONE
+[63486][   progress] src/main/java/org/apache/commons/collections4/iterators/ObjectArrayIterator.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/functors/ForClosure.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/bidimap/UnmodifiableBidiMap.java starting
+[63482][   progress] src/main/java/org/apache/commons/collections4/collection/UnmodifiableBoundedCollection.java starting
+[63492][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/package-info.java starting
+[63485][   progress] src/main/java/org/apache/commons/collections4/functors/EqualPredicate.java DONE
+[63492][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/package-info.java DONE
+[63486][   progress] src/main/java/org/apache/commons/collections4/set/ListOrderedSet.java starting
+[63480][   progress] src/main/java/org/apache/commons/collections4/bidimap/DualHashBidiMap.java DONE
+[63485][   progress] src/main/java/org/apache/commons/collections4/iterators/EmptyListIterator.java starting
+[63483][   progress] src/main/java/org/apache/commons/collections4/comparators/FixedOrderComparator.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/bloomfilter/BitMapExtractor.java DONE
+[63492][   progress] src/main/java/org/apache/commons/collections4/queue/PredicatedQueue.java starting
+[63480][   progress] src/main/java/org/apache/commons/collections4/functors/IfClosure.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/map/CaseInsensitiveMap.java DONE
+[63488][   progress] src/main/java/org/apache/commons/collections4/functors/SwitchClosure.java DONE
+[63480][   progress] src/main/java/org/apache/commons/collections4/functors/IfClosure.java DONE
+[63482][   progress] src/main/java/org/apache/commons/collections4/collection/UnmodifiableBoundedCollection.java DONE
+[63492][   progress] src/main/java/org/apache/commons/collections4/queue/PredicatedQueue.java DONE
+[63480][   progress] src/main/java/org/apache/commons/collections4/map/MultiKeyMap.java starting
+[63479][   progress] src/main/java/org/apache/commons/collections4/iterators/FilterIterator.java starting
+[63477][   progress] src/main/java/org/apache/commons/collections4/list/SetUniqueList.java DONE
+[63490][   progress] src/main/java/org/apache/commons/collections4/multimap/AbstractListValuedMap.java DONE
+[63487][   progress] src/main/java/org/apache/commons/collections4/MapUtils.java DONE
+[63489][   progress] src/main/java/org/apache/commons/collections4/bidimap/UnmodifiableBidiMap.java DONE
+[63485][   progress] src/main/java/org/apache/commons/collections4/iterators/EmptyListIterator.java DONE
+[63479][   progress] src/main/java/org/apache/commons/collections4/iterators/FilterIterator.java DONE
+[63486][   progress] src/main/java/org/apache/commons/collections4/set/ListOrderedSet.java DONE
+[63478][   progress] src/main/java/org/apache/commons/collections4/properties/OrderedProperties.java DONE
+[63480][   progress] src/main/java/org/apache/commons/collections4/map/MultiKeyMap.java DONE
+[63480][   progress] src/main/java/org/apache/commons/collections4/map/Flat3Map.java starting
+[63481][   progress] src/main/java/org/apache/commons/collections4/map/ListOrderedMap.java starting
+[63480][   progress] src/main/java/org/apache/commons/collections4/map/Flat3Map.java DONE
+[63481][   progress] src/main/java/org/apache/commons/collections4/map/ListOrderedMap.java DONE
+[63477][   progress] src/main/java/org/apache/commons/collections4/list/TreeList.java starting
+[63477][   progress] src/main/java/org/apache/commons/collections4/list/TreeList.java DONE
+[63330][      debug] restart count: 55
+[63330][      debug] Backend stats:
+[63330][      debug]   cache stats: name=attributes; hit rate=87%; total queries=923890
+[63330][      debug]   cache stats: name=int_widths; hit rate=0%; total queries=60064
+[63330][      debug]   cache stats: name=racerd_sync_fields; hit rate=37%; total queries=182
+[63330][      debug]   cache stats: name=summaries; hit rate=44%; total queries=88980
+[63330][      debug]   summary_file_try_load= 50141
+[63330][      debug]   summary_read_from_disk= 11492
+[63330][      debug]   summary_specializations= 386
+[63330][      debug]   ondemand_procs_analyzed= 6031
+[63330][      debug]   ondemand_double_analysis_prevented= 0
+[63330][      debug]   ondemand_recursion_cycle_restart_limit_hit= 0
+[63330][      debug]   ondemand_callchain_limit_hit= 0
+[63330][      debug]   proc_locker_lock_time_user= 0.58870200
+[63330][      debug]   proc_locker_lock_time_sys= 0.19498700
+[63330][      debug]   proc_locker_lock_time_wall= 0.82055891
+[63330][      debug]   proc_locker_lock_time_oncpu_pct= 96%
+[63330][      debug]   proc_locker_unlock_time_user= 0.51954500
+[63330][      debug]   proc_locker_unlock_time_sys= 0.15263300
+[63330][      debug]   proc_locker_unlock_time_wall= 0.72587541
+[63330][      debug]   proc_locker_unlock_time_oncpu_pct= 93%
+[63330][      debug]   restart_scheduler_useful_time_user= 95.56276100
+[63330][      debug]   restart_scheduler_useful_time_sys= 7.18393000
+[63330][      debug]   restart_scheduler_useful_time_wall= 106.17123681
+[63330][      debug]   restart_scheduler_useful_time_oncpu_pct= 97%
+[63330][      debug]   restart_scheduler_total_time_user= 95.82384300
+[63330][      debug]   restart_scheduler_total_time_sys= 7.24437000
+[63330][      debug]   restart_scheduler_total_time_wall= 106.49952624
+[63330][      debug]   restart_scheduler_total_time_oncpu_pct= 97%
+[63330][      debug]   pulse_aliasing_contradictions= 198
+[63330][      debug]   pulse_args_length_contradictions= 0
+[63330][      debug]   pulse_captured_vars_length_contradictions= 0
+[63330][      debug]   pulse_disjuncts_dropped= 24423
+[63330][      debug]   pulse_interrupted_loops= 597
+[63330][      debug]   pulse_unknown_calls= 11442
+[63330][      debug]   pulse_unknown_calls_on_hack_resource= 0
+[63330][      debug]   pulse_summaries_contradictions= 0
+[63330][      debug]   pulse_summaries_unsat_for_caller= 2380
+[63330][      debug]   pulse_summaries_unsat_for_caller_percent= 39
+[63330][      debug]   pulse_summaries_with_some_unreachable_nodes= 682
+[63330][      debug]   pulse_summaries_with_some_unreachable_nodes_percent= 11
+[63330][      debug]   pulse_summaries_with_some_unreachable_returns= 294
+[63330][      debug]   pulse_summaries_with_some_unreachable_returns_percent= 0.4%
+[63330][      debug]   pulse_summaries_count= [0 -> 7, 1 -> 3130, 2 -> 749, 3 -> 216, 4 -> 337, 5 -> 169, 6 -> 91, 7 -> 37, 8 -> 195, 9 -> 59, 10 -> 77, 11 -> 22, 12 -> 43, 13 -> 22, 14 -> 27, 15 -> 53, 16 -> 48, 17 -> 40, 18 -> 45, 19 -> 45, 20 -> 514, 21 -> 33, 22 -> 9, 23 -> 4, 24 -> 11, 25 -> 7, 26 -> 3, 27 -> 7, 28 -> 2, 29 -> 1, 30 -> 6, 31 -> 1, 32 -> 1, 34 -> 2, 35 -> 2, 37 -> 1, 38 -> 2, 40 -> 13]
+[63330][      debug]   pulse_summaries_total_disjuncts= 29533
+[63330][      debug]   pulse_summaries_count_0_continue_program= 273
+[63330][      debug]   pulse_summaries_count_0_percent= 4
+[63330][      debug]   timeouts= 0
+[63330][      debug]   timings= timings for fragment-retains-view:
+[63330][      debug]     p10: 0.000001s p20: 0.000001s p30: 0.000001s p40: 0.000001s
+[63330][      debug]     p50: 0.000001s p60: 0.000002s p70: 0.000002s p80: 0.000002s
+[63330][      debug]     p90: 0.000002s p95: 0.000002s p96: 0.000003s p97: 0.000003s
+[63330][      debug]     p98: 0.000003s p99: 0.000003s p99.9: 0.000044s p99.99: 0.002831s 
+[63330][      debug]   timings for inefficient-keyset-iterator:
+[63330][      debug]     p10: 0.000009s p20: 0.000011s p30: 0.000013s p40: 0.000015s
+[63330][      debug]     p50: 0.000017s p60: 0.000018s p70: 0.000021s p80: 0.000025s
+[63330][      debug]     p90: 0.000039s p95: 0.000060s p96: 0.000068s p97: 0.000080s
+[63330][      debug]     p98: 0.000101s p99: 0.000182s p99.9: 0.000858s p99.99: 0.001546s 
+[63330][      debug]   timings for pulse:
+[63330][      debug]     p10: 0.000934s p20: 0.001353s p30: 0.001875s p40: 0.002487s
+[63330][      debug]     p50: 0.003349s p60: 0.004656s p70: 0.007247s p80: 0.013839s
+[63330][      debug]     p90: 0.031972s p95: 0.062926s p96: 0.078171s p97: 0.097500s
+[63330][      debug]     p98: 0.133304s p99: 0.176802s p99.9: 0.723587s p99.99: 1.749193s 
+[63330][      debug]   timings for racerd:
+[63330][      debug]     p10: 0.000004s p20: 0.000095s p30: 0.000134s p40: 0.000173s
+[63330][      debug]     p50: 0.000220s p60: 0.000282s p70: 0.000372s p80: 0.000512s
+[63330][      debug]     p90: 0.000869s p95: 0.001407s p96: 0.001667s p97: 0.001870s
+[63330][      debug]     p98: 0.002514s p99: 0.003681s p99.9: 0.009027s p99.99: 0.024501s 
+[63330][      debug]   timings for starvation:
+[63330][      debug]     p10: 0.000088s p20: 0.000173s p30: 0.000255s p40: 0.000336s
+[63330][      debug]     p50: 0.000420s p60: 0.000516s p70: 0.000646s p80: 0.000872s
+[63330][      debug]     p90: 0.001451s p95: 0.002315s p96: 0.002693s p97: 0.003273s
+[63330][      debug]     p98: 0.004104s p99: 0.005669s p99.9: 0.014788s p99.99: 0.026395s 
+[63330][      debug]   timings for preanalysis:
+[63330][      debug]     p10: 0.000395s p20: 0.000474s p30: 0.000566s p40: 0.000671s
+[63330][      debug]     p50: 0.000841s p60: 0.001091s p70: 0.001493s p80: 0.002268s
+[63330][      debug]     p90: 0.003991s p95: 0.006198s p96: 0.007007s p97: 0.007846s
+[63330][      debug]     p98: 0.009359s p99: 0.012664s p99.9: 0.050374s p99.99: 0.063643s 
+[63330][      debug]   
+[63330][      debug]   longest_proc_duration_heap= [
+[63330][      debug]   3696673us: src/main/java/org/apache/commons/collections4/bidimap/TreeBidiMap.java: void TreeBidiMap$Inverse.putAll(Map)
+[63330][      debug]   3655350us: src/main/java/org/apache/commons/collections4/bidimap/TreeBidiMap.java: Comparable TreeBidiMap$Inverse.put(Comparable,Comparable)
+[63330][      debug]   3567533us: src/main/java/org/apache/commons/collections4/bidimap/TreeBidiMap.java: void TreeBidiMap.doPut(Comparable,Comparable)
+[63330][      debug]   2050246us: src/main/java/org/apache/commons/collections4/bidimap/TreeBidiMap.java: void TreeBidiMap.doRedBlackDeleteFixup(TreeBidiMap$Node,TreeBidiMap$DataElement)
+[63330][      debug]   1706991us: src/main/java/org/apache/commons/collections4/ListUtils.java: List ListUtils.longestCommonSubsequence(List,List,Equator)
+[63330][      debug]   1386395us: src/main/java/org/apache/commons/collections4/bidimap/TreeBidiMap.java: void TreeBidiMap.insertValue(TreeBidiMap$Node)
+[63330][      debug]   1359069us: src/main/java/org/apache/commons/collections4/MapUtils.java: void MapUtils.debugPrint(PrintStream,Object,Map)
+[63330][      debug]   1263821us: src/main/java/org/apache/commons/collections4/bidimap/TreeBidiMap.java: void TreeBidiMap.insertValue(TreeBidiMap$Node)
+[63330][      debug]   1218465us: src/main/java/org/apache/commons/collections4/trie/AbstractPatriciaTrie.java: Object AbstractPatriciaTrie$RangeEntryMap.lastKey()
+[63330][      debug]   1204346us: src/main/java/org/apache/commons/collections4/map/CompositeMap.java: Set CompositeMap.keySet()
+[63330][      debug]   ]
+[63330][      debug]   process_times_user= 103.36070200
+[63330][      debug]   process_times_sys= 8.31304000
+[63330][      debug]   process_times_wall= 135.68176139
+[63330][      debug]   process_times_oncpu_pct= 82%
+[63330][      debug]   useful_times_user= 103.08438800
+[63330][      debug]   useful_times_sys= 8.22094200
+[63330][      debug]   useful_times_wall= 114.91669644
+[63330][      debug]   useful_times_oncpu_pct= 97%
+[63330][      debug]   spec_store_times_user= 1.69632800
+[63330][      debug]   spec_store_times_sys= 0.40934700
+[63330][      debug]   spec_store_times_wall= 4.45052388
+[63330][      debug]   spec_store_times_oncpu_pct= 47%
+[63330][      debug]   
+[63330][      debug] GC stats for backend_stats.gc_stats_add.:
+[63330][      debug]   minor_words: 6.06554e+09
+[63330][      debug]   promoted_words: 1.68545e+08
+[63330][      debug]   major_words: 2.92222e+08
+[63330][      debug]   minor_collections: 5911
+[63330][      debug]   major_collections: 238
+[63330][      debug]   compactions: 0
+[63330][      debug]   top_heap_words: 98806254
+[63330][      debug]   
+[63330][      debug] GC stats for backend_stats.gc_stats_max.:
+[63330][      debug]   minor_words: 6.02016e+08
+[63330][      debug]   promoted_words: 1.51858e+07
+[63330][      debug]   major_words: 2.49827e+07
+[63330][      debug]   minor_collections: 584
+[63330][      debug]   major_collections: 18
+[63330][      debug]   compactions: 0
+[63330][      debug]   top_heap_words: 9138084
+[63330][      debug]   
+[63330][      debug] Average over 16 processes
+[63330][      debug] GC stats for backend_stats.gc_stats_average.:
+[63330][      debug]   minor_words: 3.79096e+08
+[63330][      debug]   promoted_words: 1.05341e+07
+[63330][      debug]   major_words: 1.82639e+07
+[63330][      debug]   minor_collections: 369
+[63330][      debug]   major_collections: 14
+[63330][      debug]   compactions: 0
+[63330][      debug]   top_heap_words: 6175390
+[63330][      debug]   
+[63330][      debug] Analysis phase finished in 8.6s
+[63330][      debug] backend_stats.scheduler_process_analysis_time_user= 0.96609000
+[63330][      debug] backend_stats.scheduler_process_analysis_time_sys= 1.25679200
+[63330][      debug] backend_stats.scheduler_process_analysis_time_wall= 8.59474108
+[63330][      debug] backend_stats.scheduler_process_analysis_time_oncpu_pct= 26%
+[63330][      debug] GC stats for analysis_scheduler:
+[63330][      debug]   minor_words: 3.18775e+07
+[63330][      debug]   promoted_words: 2.10337e+06
+[63330][      debug]   major_words: 3.08856e+06
+[63330][      debug]   minor_collections: 39
+[63330][      debug]   major_collections: 6
+[63330][      debug]   compactions: 1
+[63330][      debug]   top_heap_words: 3361538
+[63330][      debug]   
+[63330][     result] 
+src/main/java/org/apache/commons/collections4/MapUtils.java:293: error: Null Dereference(NULLPTR_DEREFERENCE)
+  `value` could be null (from the call to `MapUtils.getBoolean(...)` on line 292) and is dereferenced. 
+  291.       public static <K> boolean getBooleanValue(final Map<? super K, ?> map, final K key) {
+  292.           final Boolean value = getBoolean(map, key);
+  293. >         return Boolean.TRUE.equals(value);
+  294.       }
+  295.   
+
+src/main/java/org/apache/commons/collections4/map/AbstractSortedMapDecorator.java:74: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `AbstractSortedMapDecorator$SortedMapIterator.hasPrevious()` reads without synchronization from `this.iterator`, which races with the write in method `AbstractSortedMapDecorator$SortedMapIterator.reset()`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  72.           @Override
+  73.           public boolean hasPrevious() {
+  74. >             return ((ListIterator<Map.Entry<K, V>>) iterator).hasPrevious();
+  75.           }
+  76.   
+
+src/main/java/org/apache/commons/collections4/map/AbstractSortedMapDecorator.java:82: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `AbstractSortedMapDecorator$SortedMapIterator.previous()` reads without synchronization from `this.iterator`, which races with the write in method `AbstractSortedMapDecorator$SortedMapIterator.reset()`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  80.           @Override
+  81.           public K previous() {
+  82. >             entry = ((ListIterator<Map.Entry<K, V>>) iterator).previous();
+  83.               return getKey();
+  84.           }
+
+src/main/java/org/apache/commons/collections4/map/CompositeMap.java:218: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `CompositeMap.clear()` reads without synchronization from `this.composite`, which races with the write in method `CompositeMap.addComposited(...)`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  216.       @Override
+  217.       public void clear() {
+  218. >         for (int i = composite.length - 1; i >= 0; --i) {
+  219.               composite[i].clear();
+  220.           }
+
+src/main/java/org/apache/commons/collections4/map/CompositeMap.java:267: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `CompositeMap.containsValue(...)` reads without synchronization from `this.composite`, which races with the write in method `CompositeMap.addComposited(...)`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  265.       @Override
+  266.       public boolean containsValue(final Object value) {
+  267. >         for (int i = composite.length - 1; i >= 0; --i) {
+  268.               if (composite[i].containsValue(value)) {
+  269.                   return true;
+
+
+Found 41 issues (console output truncated to 5, see '/home/bigbird/commons-collections/infer-out/report.txt' for the full list)
+                        Issue Type(ISSUED_TYPE_ID): #
+  Thread Safety Violation(THREAD_SAFETY_VIOLATION): 38
+             Null Dereference(NULLPTR_DEREFERENCE): 3
+
+[63330][      debug] GC stats for report:
+[63330][      debug]   minor_words: 2.09695e+06
+[63330][      debug]   promoted_words: 29971
+[63330][      debug]   major_words: 183230
+[63330][      debug]   minor_collections: 2
+[63330][      debug]   major_collections: 0
+[63330][      debug]   compactions: 0
+[63330][      debug]   top_heap_words: 3746794
+[63330][      debug]   
+[63330][      debug] GC stats for main_process_full:
+[63330][      debug]   minor_words: 3.71142e+07
+[63330][      debug]   promoted_words: 2.68118e+06
+[63330][      debug]   major_words: 3.84934e+06
+[63330][      debug]   minor_collections: 49
+[63330][      debug]   major_collections: 10
+[63330][      debug]   compactions: 1
+[63330][      debug]   top_heap_words: 3746794
+[63330][      debug]   

@@ -1,0 +1,411 @@
+#0
+src/main/java/org/apache/commons/collections4/MapUtils.java:293: error: Null Dereference(NULLPTR_DEREFERENCE)
+  `value` could be null (from the call to `MapUtils.getBoolean(...)` on line 292) and is dereferenced. 
+  291.       public static <K> boolean getBooleanValue(final Map<? super K, ?> map, final K key) {
+  292.           final Boolean value = getBoolean(map, key);
+  293. >         return Boolean.TRUE.equals(value);
+  294.       }
+  295.   
+
+#1
+src/main/java/org/apache/commons/collections4/map/AbstractSortedMapDecorator.java:74: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `AbstractSortedMapDecorator$SortedMapIterator.hasPrevious()` reads without synchronization from `this.iterator`, which races with the write in method `AbstractSortedMapDecorator$SortedMapIterator.reset()`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  72.           @Override
+  73.           public boolean hasPrevious() {
+  74. >             return ((ListIterator<Map.Entry<K, V>>) iterator).hasPrevious();
+  75.           }
+  76.   
+
+#2
+src/main/java/org/apache/commons/collections4/map/AbstractSortedMapDecorator.java:82: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `AbstractSortedMapDecorator$SortedMapIterator.previous()` reads without synchronization from `this.iterator`, which races with the write in method `AbstractSortedMapDecorator$SortedMapIterator.reset()`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  80.           @Override
+  81.           public K previous() {
+  82. >             entry = ((ListIterator<Map.Entry<K, V>>) iterator).previous();
+  83.               return getKey();
+  84.           }
+
+#3
+src/main/java/org/apache/commons/collections4/map/CompositeMap.java:218: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `CompositeMap.clear()` reads without synchronization from `this.composite`, which races with the write in method `CompositeMap.addComposited(...)`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  216.       @Override
+  217.       public void clear() {
+  218. >         for (int i = composite.length - 1; i >= 0; --i) {
+  219.               composite[i].clear();
+  220.           }
+
+#4
+src/main/java/org/apache/commons/collections4/map/CompositeMap.java:267: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `CompositeMap.containsValue(...)` reads without synchronization from `this.composite`, which races with the write in method `CompositeMap.addComposited(...)`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  265.       @Override
+  266.       public boolean containsValue(final Object value) {
+  267. >         for (int i = composite.length - 1; i >= 0; --i) {
+  268.               if (composite[i].containsValue(value)) {
+  269.                   return true;
+
+#5
+src/main/java/org/apache/commons/collections4/map/CompositeMap.java:295: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `CompositeMap.entrySet()` reads without synchronization from `this.composite`, which races with the write in method `CompositeMap.addComposited(...)`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  293.       public Set<Map.Entry<K, V>> entrySet() {
+  294.           final CompositeSet<Map.Entry<K, V>> entries = new CompositeSet<>();
+  295. >         for (int i = composite.length - 1; i >= 0; --i) {
+  296.               entries.addComposited(composite[i].entrySet());
+  297.           }
+
+#6
+src/main/java/org/apache/commons/collections4/map/CompositeMap.java:342: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `CompositeMap.get(...)` reads without synchronization from `this.composite`, which races with the write in method `CompositeMap.addComposited(...)`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  340.       @Override
+  341.       public V get(final Object key) {
+  342. >         for (int i = composite.length - 1; i >= 0; --i) {
+  343.               if (composite[i].containsKey(key)) {
+  344.                   return composite[i].get(key);
+
+#7
+src/main/java/org/apache/commons/collections4/map/CompositeMap.java:370: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `CompositeMap.isEmpty()` reads without synchronization from `this.composite`, which races with the write in method `CompositeMap.addComposited(...)`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  368.       @Override
+  369.       public boolean isEmpty() {
+  370. >         for (int i = composite.length - 1; i >= 0; --i) {
+  371.               if (!composite[i].isEmpty()) {
+  372.                   return false;
+
+#8
+src/main/java/org/apache/commons/collections4/map/CompositeMap.java:397: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `CompositeMap.keySet()` reads without synchronization from `this.composite`, which races with the write in method `CompositeMap.addComposited(...)`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  395.       public Set<K> keySet() {
+  396.           final CompositeSet<K> keys = new CompositeSet<>();
+  397. >         for (int i = composite.length - 1; i >= 0; --i) {
+  398.               keys.addComposited(composite[i].keySet());
+  399.           }
+
+#9
+src/main/java/org/apache/commons/collections4/map/CompositeMap.java:433: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `CompositeMap.put(...)` reads without synchronization from `this.composite`, which races with the write in method `CompositeMap.addComposited(...)`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  431.               throw new UnsupportedOperationException("No mutator specified");
+  432.           }
+  433. >         return mutator.put(this, composite, key, value);
+  434.       }
+  435.   
+
+#10
+src/main/java/org/apache/commons/collections4/map/CompositeMap.java:462: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `CompositeMap.putAll(...)` reads without synchronization from `this.composite`, which races with the write in method `CompositeMap.addComposited(...)`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  460.               throw new UnsupportedOperationException("No mutator specified");
+  461.           }
+  462. >         mutator.putAll(this, composite, map);
+  463.       }
+  464.   
+
+#11
+src/main/java/org/apache/commons/collections4/map/CompositeMap.java:492: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `CompositeMap.remove(...)` reads without synchronization from `this.composite`, which races with the write in method `CompositeMap.addComposited(...)`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  490.       @Override
+  491.       public V remove(final Object key) {
+  492. >         for (int i = composite.length - 1; i >= 0; --i) {
+  493.               if (composite[i].containsKey(key)) {
+  494.                   return composite[i].remove(key);
+
+#12
+src/main/java/org/apache/commons/collections4/map/CompositeMap.java:540: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `CompositeMap.size()` reads without synchronization from `this.composite`, which races with the write in method `CompositeMap.addComposited(...)`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  538.       public int size() {
+  539.           int size = 0;
+  540. >         for (int i = composite.length - 1; i >= 0; --i) {
+  541.               size += composite[i].size();
+  542.           }
+
+#13
+src/main/java/org/apache/commons/collections4/map/CompositeMap.java:562: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `CompositeMap.values()` reads without synchronization from `this.composite`, which races with the write in method `CompositeMap.addComposited(...)`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  560.       public Collection<V> values() {
+  561.           final CompositeCollection<V> values = new CompositeCollection<>();
+  562. >         for (int i = composite.length - 1; i >= 0; --i) {
+  563.               values.addComposited(composite[i].values());
+  564.           }
+
+#14
+src/main/java/org/apache/commons/collections4/map/ConcurrentReferenceHashMap.java:963: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Unprotected write. Non-private method `ConcurrentReferenceHashMap$Segment.rehash()` writes to field `this.threshold` outside of synchronization.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  961.               //
+  962.               final HashEntry<K, V>[] newTable = HashEntry.newArray(oldCapacity << 1);
+  963. >             threshold = (int) (newTable.length * loadFactor);
+  964.               final int sizeMask = newTable.length - 1;
+  965.               int reduce = 0;
+
+#15
+src/main/java/org/apache/commons/collections4/map/ConcurrentReferenceHashMap.java:1117: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Unprotected write. Non-private method `ConcurrentReferenceHashMap$Segment.setTable(...)` writes to field `this.threshold` outside of synchronization.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  1115.            */
+  1116.           void setTable(final HashEntry<K, V>[] newTable) {
+  1117. >             threshold = (int) (newTable.length * loadFactor);
+  1118.               table = newTable;
+  1119.               refQueue = new ReferenceQueue<>();
+
+#16
+src/main/java/org/apache/commons/collections4/map/EntrySetToMapIteratorAdapter.java:87: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `EntrySetToMapIteratorAdapter.hasNext()` reads without synchronization from `this.iterator`, which races with the write in method `EntrySetToMapIteratorAdapter.reset()`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  85.       @Override
+  86.       public boolean hasNext() {
+  87. >         return iterator.hasNext();
+  88.       }
+  89.   
+
+#17
+src/main/java/org/apache/commons/collections4/map/EntrySetToMapIteratorAdapter.java:95: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `EntrySetToMapIteratorAdapter.next()` reads without synchronization from `this.iterator`, which races with the write in method `EntrySetToMapIteratorAdapter.reset()`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  93.       @Override
+  94.       public K next() {
+  95. >         entry = iterator.next();
+  96.           return getKey();
+  97.       }
+
+#18
+src/main/java/org/apache/commons/collections4/map/EntrySetToMapIteratorAdapter.java:104: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `EntrySetToMapIteratorAdapter.remove()` reads without synchronization from `this.iterator`, which races with the write in method `EntrySetToMapIteratorAdapter.reset()`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  102.       @Override
+  103.       public void remove() {
+  104. >         iterator.remove();
+  105.           entry = null;
+  106.       }
+
+#19
+src/main/java/org/apache/commons/collections4/map/MultiValueMap.java:150: error: Null Dereference(NULLPTR_DEREFERENCE)
+  `this->values` could be null (from the call to `MultiValueMap.getCollection(...)` on line 149) and is dereferenced. 
+  148.               this.key = key;
+  149.               this.values = getCollection(key);
+  150. >             this.iterator = values.iterator();
+  151.           }
+  152.   
+
+#20
+src/main/java/org/apache/commons/collections4/map/StaticBucketMap.java:117: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `StaticBucketMap$BaseIterator.hasNext()` reads without synchronization from container `this.current` via call to `ArrayList.isEmpty()`, which races with the write in method `StaticBucketMap$BaseIterator.hasNext()`.
+ Reporting because this access may occur on a background thread. 
+  115.   
+  116.           public boolean hasNext() {
+  117. >             if (!current.isEmpty()) {
+  118.                   return true;
+  119.               }
+
+#21
+src/main/java/org/apache/commons/collections4/map/StaticBucketMap.java:120: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `StaticBucketMap$BaseIterator.hasNext()` reads without synchronization from `this.bucket`, which races with the write in method `StaticBucketMap$BaseIterator.hasNext()`.
+ Reporting because this access may occur on a background thread. 
+  118.                   return true;
+  119.               }
+  120. >             while (bucket < buckets.length) {
+  121.                   synchronized (locks[bucket]) {
+  122.                       Node<K, V> n = buckets[bucket];
+
+#22
+src/main/java/org/apache/commons/collections4/map/StaticBucketMap.java:137: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `StaticBucketMap$BaseIterator.nextEntry()` indirectly reads without synchronization from `this.bucket`, which races with the write in method `StaticBucketMap$BaseIterator.hasNext()`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  135.   
+  136.           protected Map.Entry<K, V> nextEntry() {
+  137. >             if (!hasNext()) {
+  138.                   throw new NoSuchElementException();
+  139.               }
+
+#23
+src/main/java/org/apache/commons/collections4/map/StaticBucketMap.java:140: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Unprotected write. Non-private method `StaticBucketMap$BaseIterator.nextEntry()` mutates container `this.current` via call to `ArrayList.remove(...)` outside of synchronization.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  138.                   throw new NoSuchElementException();
+  139.               }
+  140. >             last = current.remove(current.size() - 1);
+  141.               return last;
+  142.           }
+
+#24
+src/main/java/org/apache/commons/collections4/map/StaticBucketMap.java:166: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Unprotected write. Non-private method `StaticBucketMap$EntrySet.clear()` mutates container `this.this$0` via call to `StaticBucketMap.clear()` outside of synchronization.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  164.           @Override
+  165.           public void clear() {
+  166. >             StaticBucketMap.this.clear();
+  167.           }
+  168.   
+
+#25
+src/main/java/org/apache/commons/collections4/map/StaticBucketMap.java:208: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `StaticBucketMap$EntrySet.size()` reads without synchronization from container `this.this$0` via call to `StaticBucketMap.size()`, which races with the write in method `StaticBucketMap$EntrySet.remove(...)`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  206.           @Override
+  207.           public int size() {
+  208. >             return StaticBucketMap.this.size();
+  209.           }
+  210.   
+
+#26
+src/main/java/org/apache/commons/collections4/map/StaticBucketMap.java:226: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Unprotected write. Non-private method `StaticBucketMap$KeySet.clear()` mutates container `this.this$0` via call to `StaticBucketMap.clear()` outside of synchronization.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  224.           @Override
+  225.           public void clear() {
+  226. >             StaticBucketMap.this.clear();
+  227.           }
+  228.   
+
+#27
+src/main/java/org/apache/commons/collections4/map/StaticBucketMap.java:231: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `StaticBucketMap$KeySet.contains(...)` reads without synchronization from container `this.this$0` via call to `StaticBucketMap.containsKey(...)`, which races with the write in method `StaticBucketMap$KeySet.remove(...)`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  229.           @Override
+  230.           public boolean contains(final Object obj) {
+  231. >             return StaticBucketMap.this.containsKey(obj);
+  232.           }
+  233.   
+
+#28
+src/main/java/org/apache/commons/collections4/map/StaticBucketMap.java:256: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `StaticBucketMap$KeySet.size()` reads without synchronization from container `this.this$0` via call to `StaticBucketMap.size()`, which races with the write in method `StaticBucketMap$KeySet.remove(...)`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  254.           @Override
+  255.           public int size() {
+  256. >             return StaticBucketMap.this.size();
+  257.           }
+  258.   
+
+#29
+src/main/java/org/apache/commons/collections4/multimap/AbstractMultiValuedMap.java:385: error: Null Dereference(NULLPTR_DEREFERENCE)
+  `this->values` could be null (null value originating from line 384) and is dereferenced. 
+  383.               this.key = key;
+  384.               this.values = getMap().get(key);
+  385. >             this.iterator = values.iterator();
+  386.           }
+  387.   
+
+#30
+src/main/java/org/apache/commons/collections4/properties/OrderedProperties.java:84: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `OrderedProperties.entrySet()` reads without synchronization from container `this.orderedKeys` via call to `Collection.stream()`, which races with the write in method `OrderedProperties.merge(...)`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  82.       @Override
+  83.       public Set<Map.Entry<Object, Object>> entrySet() {
+  84. >         return orderedKeys.stream().map(k -> new SimpleEntry<>(k, get(k))).collect(Collectors.toCollection(LinkedHashSet::new));
+  85.       }
+  86.   
+
+#31
+src/main/java/org/apache/commons/collections4/set/CompositeSet.java:244: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `CompositeSet.clear()` reads without synchronization from container `this.all` via call to `List.iterator()`, which races with the write in method `CompositeSet.addComposited(...)`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  242.       @Override
+  243.       public void clear() {
+  244. >         for (final Collection<E> coll : all) {
+  245.               coll.clear();
+  246.           }
+
+#32
+src/main/java/org/apache/commons/collections4/set/CompositeSet.java:259: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `CompositeSet.contains(...)` reads without synchronization from container `this.all` via call to `List.iterator()`, which races with the write in method `CompositeSet.addComposited(...)`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  257.       @Override
+  258.       public boolean contains(final Object obj) {
+  259. >         for (final Set<E> item : all) {
+  260.               if (item.contains(obj)) {
+  261.                   return true;
+
+#33
+src/main/java/org/apache/commons/collections4/set/CompositeSet.java:344: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `CompositeSet.isEmpty()` reads without synchronization from container `this.all` via call to `List.iterator()`, which races with the write in method `CompositeSet.addComposited(...)`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  342.       @Override
+  343.       public boolean isEmpty() {
+  344. >         for (final Set<E> item : all) {
+  345.               if (!item.isEmpty()) {
+  346.                   return false;
+
+#34
+src/main/java/org/apache/commons/collections4/set/CompositeSet.java:364: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `CompositeSet.iterator()` reads without synchronization from container `this.all` via call to `List.isEmpty()`, which races with the write in method `CompositeSet.addComposited(...)`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  362.       @Override
+  363.       public Iterator<E> iterator() {
+  364. >         if (all.isEmpty()) {
+  365.               return EmptyIterator.<E>emptyIterator();
+  366.           }
+
+#35
+src/main/java/org/apache/commons/collections4/set/CompositeSet.java:404: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `CompositeSet.removeAll(...)` reads without synchronization from container `this.all` via call to `List.iterator()`, which races with the write in method `CompositeSet.addComposited(...)`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  402.           }
+  403.           boolean changed = false;
+  404. >         for (final Collection<E> item : all) {
+  405.               changed |= item.removeAll(coll);
+  406.           }
+
+#36
+src/main/java/org/apache/commons/collections4/set/CompositeSet.java:416: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Unprotected write. Non-private method `CompositeSet.removeComposited(...)` mutates container `this.all` via call to `List.remove(...)` outside of synchronization.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  414.        */
+  415.       public void removeComposited(final Set<E> set) {
+  416. >         all.remove(set);
+  417.       }
+  418.   
+
+#37
+src/main/java/org/apache/commons/collections4/set/CompositeSet.java:428: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `CompositeSet.removeIf(...)` reads without synchronization from container `this.all` via call to `List.iterator()`, which races with the write in method `CompositeSet.addComposited(...)`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  426.           }
+  427.           boolean changed = false;
+  428. >         for (final Collection<E> item : all) {
+  429.               changed |= item.removeIf(filter);
+  430.           }
+
+#38
+src/main/java/org/apache/commons/collections4/set/CompositeSet.java:447: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `CompositeSet.retainAll(...)` reads without synchronization from container `this.all` via call to `List.iterator()`, which races with the write in method `CompositeSet.addComposited(...)`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  445.       public boolean retainAll(final Collection<?> coll) {
+  446.           boolean changed = false;
+  447. >         for (final Collection<E> item : all) {
+  448.               changed |= item.retainAll(coll);
+  449.           }
+
+#39
+src/main/java/org/apache/commons/collections4/set/CompositeSet.java:472: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `CompositeSet.size()` reads without synchronization from container `this.all` via call to `List.iterator()`, which races with the write in method `CompositeSet.addComposited(...)`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  470.       public int size() {
+  471.           int size = 0;
+  472. >         for (final Set<E> item : all) {
+  473.               size += item.size();
+  474.           }
+
+#40
+src/main/java/org/apache/commons/collections4/set/CompositeSet.java:513: warning: Thread Safety Violation(THREAD_SAFETY_VIOLATION)
+  Read/Write race. Non-private method `CompositeSet.toArray(...)` reads without synchronization from container `this.all` via call to `List.iterator()`, which races with the write in method `CompositeSet.addComposited(...)`.
+ Reporting because another access to the same memory occurs on a background thread, although this access may not. 
+  511.   
+  512.           int offset = 0;
+  513. >         for (final Collection<E> item : all) {
+  514.               for (final E e : item) {
+  515.                   result[offset++] = e;
+
+Found 41 issues
+                        Issue Type(ISSUED_TYPE_ID): #
+  Thread Safety Violation(THREAD_SAFETY_VIOLATION): 38
+             Null Dereference(NULLPTR_DEREFERENCE): 3
